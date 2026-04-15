@@ -1,0 +1,22 @@
+[
+    {
+        "city": "Beijing",
+        "temp": 28.1,
+        "weather": "自行判断"
+    },
+    {
+        "city": "Shanghai",
+        "temp": 24.3,
+        "weather": "自行判断"
+    },
+    {
+        "city": "Guangzhou",
+        "temp": 32.5,
+        "weather": "自行判断"
+    },
+    {
+        "city": "Shenzhen",
+        "temp": 27.7,
+        "weather": "自行判断"
+    }
+]
